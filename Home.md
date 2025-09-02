@@ -1,19 +1,26 @@
 # 🌐 Azure Landing Zone
 
-Ye repo Terraform code rakhta hai jo **secure, scalable, aur compliant Azure Landing Zone** banata hai Microsoft CAF best practices follow karke.
+This repository contains **Terraform code** to provision a **secure, scalable, and compliant Azure Landing Zone**, following the **Microsoft Cloud Adoption Framework (CAF) best practices**.
+
+The goal of this repository is to provide a well-architected, production-ready environment that enables:
+- Centralized governance and security
+- Consistent networking with hub-and-spoke topology
+- Easy deployment of workloads across multiple environments (Dev, Test, Prod)
+- Cost visibility and compliance
 
 ---
 
 ## 📑 Wiki Contents
-- [Architecture Overview](./Architecture-Overview)
-- [Repository Structure](./Repository-Structure)
-- [How to Deploy](./How-to-Deploy)
-- [CI/CD Pipeline](./CI-CD-Pipeline)
-- [Troubleshooting](./Troubleshooting)
+- [Architecture Overview](./Architecture-Overview) – High-level architecture diagram and description
+- [Repository Structure](./Repository-Structure) – Folder and module organization
+- [How to Deploy](./How-to-Deploy) – Step-by-step guide to run Terraform locally or via CI/CD
+- [CI/CD Pipeline](./CI-CD-Pipeline) – GitHub Actions pipeline workflow
+- [Troubleshooting](./Troubleshooting) – Common issues and their resolutions
 
----1. 
+---
 
-👨‍💻 **Maintainers:**
-- Bishal Das
-- DevOps Team
+👨‍💻 **Maintainers**
+- **Bishal Das**
+- **DevOps Team**
+
 
