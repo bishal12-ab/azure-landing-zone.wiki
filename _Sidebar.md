@@ -3,9 +3,9 @@ Save Page. ✅
 
 ---
 
-### 4️⃣ CI/CD Pipeline Page Banao  
+### 4️⃣ CI/CD Pipeline  
 Title: `CI-CD-Pipeline`  
-Content paste karo:  
+ 
 
 ```md
 # 🔄 CI/CD Pipeline
